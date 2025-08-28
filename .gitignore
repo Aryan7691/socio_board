@@ -1,0 +1,41 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-*.log*
+pnpm-lock.yaml
+.pnpm-store/
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+.firebase/
+firebase-debug.log
+.runtimeconfig.json
+
+# Builds
+dist/
+build/
+.next/
+.out/
+.vercel/
+.netlify/
+
+# Coverage/Cache
+coverage/
+.vite/
+*.local
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+
+# Misc
+*.swp
+*.swo
